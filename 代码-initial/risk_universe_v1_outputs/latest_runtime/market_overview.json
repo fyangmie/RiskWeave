@@ -1,0 +1,103 @@
+{
+  "as_of_date": "2025-12-30",
+  "task": "risk_state_identification",
+  "model_summary": {
+    "Config": "Full Model",
+    "Label_Col": "Risk_Label",
+    "Checkpoint_Path": "代码-initial/risk_universe_v1_outputs/checkpoints/best_model.pth",
+    "Acc": 0.7841823056300268,
+    "Precision": 0.6738159070598749,
+    "Recall": 0.5564575645756458,
+    "F1": 0.6095392077607114,
+    "AUC": 0.7638898971495264,
+    "Decision_Threshold": 0.5800000000000001,
+    "Positive_Rate": 0.3027256478999106,
+    "Predicted_Positive_Rate": 0.25,
+    "Appendix_Mean_Future_5D_Return": 0.0043459238492173,
+    "Appendix_Sharpe_Future_5D_Return": 1.2728085739324384,
+    "Appendix_MDD_Future_5D_Return": -0.9999983603732148,
+    "Appendix_Calmar_Future_5D_Return": 1.0951746056803835
+  },
+  "risk_group_summary": [
+    {
+      "Risk_Group": "Low",
+      "Count": 1492,
+      "Risk_Hit_Rate": 0.1554959785522788,
+      "Mean_Risk_Score": 0.3038471639156341,
+      "Mean_Future_5D_Volatility": 0.0128992276020927,
+      "Median_Future_5D_Volatility": 0.0103369991626593,
+      "Mean_Future_5D_MDD": -0.0159018022399273,
+      "Median_Future_5D_MDD": -0.0092369640953004,
+      "Mean_Future_5D_Return": 0.0015248936888077,
+      "Mean_Next_Return": 0.000288181190051
+    },
+    {
+      "Risk_Group": "Medium",
+      "Count": 1492,
+      "Risk_Hit_Rate": 0.1769436997319035,
+      "Mean_Risk_Score": 0.4081339836120605,
+      "Mean_Future_5D_Volatility": 0.0140970617742988,
+      "Median_Future_5D_Volatility": 0.0123181049392958,
+      "Mean_Future_5D_MDD": -0.0164872835449514,
+      "Median_Future_5D_MDD": -0.0117835844998017,
+      "Mean_Future_5D_Return": 0.0041294393232324,
+      "Mean_Next_Return": 0.0008175279331856
+    },
+    {
+      "Risk_Group": "High",
+      "Count": 1492,
+      "Risk_Hit_Rate": 0.5757372654155496,
+      "Mean_Risk_Score": 0.701058566570282,
+      "Mean_Future_5D_Volatility": 0.0254762508799208,
+      "Median_Future_5D_Volatility": 0.0215729302857899,
+      "Mean_Future_5D_MDD": -0.0287007110291229,
+      "Median_Future_5D_MDD": -0.0212036308697287,
+      "Mean_Future_5D_Return": 0.0073834385356118,
+      "Mean_Next_Return": 0.0015157597556046
+    }
+  ],
+  "topk_risk_hits": [
+    {
+      "TopK_Fraction": 0.05,
+      "TopK_Count": 223,
+      "Risk_Hit_Rate": 0.7982062780269058,
+      "Mean_Risk_Score": 0.7877912521362305,
+      "Mean_Future_5D_Volatility": 0.0352536945922988,
+      "Mean_Future_5D_MDD": -0.0422827122682961,
+      "Mean_Future_5D_Return": 0.0040572305561086
+    },
+    {
+      "TopK_Fraction": 0.1,
+      "TopK_Count": 447,
+      "Risk_Hit_Rate": 0.7829977628635347,
+      "Mean_Risk_Score": 0.7873027920722961,
+      "Mean_Future_5D_Volatility": 0.0321707776923883,
+      "Mean_Future_5D_MDD": -0.0371289056982509,
+      "Mean_Future_5D_Return": 0.0054728020679704
+    },
+    {
+      "TopK_Fraction": 0.2,
+      "TopK_Count": 895,
+      "Risk_Hit_Rate": 0.7150837988826816,
+      "Mean_Risk_Score": 0.7693424820899963,
+      "Mean_Future_5D_Volatility": 0.029493366182041,
+      "Mean_Future_5D_MDD": -0.0336741003520077,
+      "Mean_Future_5D_Return": 0.0068526169737239
+    }
+  ],
+  "tracked_assets": [
+    "AAPL",
+    "AMD",
+    "AMZN",
+    "COST",
+    "GOOGL",
+    "JPM",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSLA",
+    "UNH",
+    "XOM"
+  ],
+  "platform_summary_text": "截至 2025-12-30，平台已覆盖 12 支资产。当前风险识别 AUC 为 0.764，F1 为 0.610。重点关注资产包括 TSLA, AMD, NVDA。"
+}

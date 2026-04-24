@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-03-26 18:44:51",
+  "stocks_config": "/server15/yxw/fyy/蓝桥杯/代码-initial/configs/ticker_universe_v1.json",
+  "raw_data_dir": "/server15/yxw/fyy/蓝桥杯/raw_data/universe_v1",
+  "result_dir": "/server15/yxw/fyy/蓝桥杯/代码-initial/risk_universe_v1_outputs/evaluation_results",
+  "latest_runtime_dir": "/server15/yxw/fyy/蓝桥杯/代码-initial/risk_universe_v1_outputs/latest_runtime",
+  "tracked_symbols": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA",
+    "TSLA",
+    "AMD",
+    "JPM",
+    "XOM",
+    "UNH",
+    "COST"
+  ],
+  "interactive_sync_enabled": true
+}

@@ -1,0 +1,50 @@
+# OS / Python / Node caches
+.DS_Store
+**/__pycache__/
+*.pyc
+frontend/.next/
+frontend/node_modules/
+
+# Legacy code lines not needed for the current deliverable
+代码-codex1/
+原始代码/
+代码-initial.zip
+
+# Large generated datasets
+代码-initial/processed_stock_sequences.csv
+代码-initial/processed_stock_sequences_universe_v1.csv
+代码-initial/primitive_daily_data.csv
+代码-initial/primitive_daily_data_universe_v1.csv
+
+# Training artifacts and experiment outputs
+代码-initial/checkpoints/
+代码-initial/ablation_checkpoints/
+代码-initial/*_outputs/
+!代码-initial/risk_universe_v1_outputs/
+代码-initial/disable_graph_*/
+代码-initial/fixed_split_*/
+代码-initial/formal_outputs/
+代码-initial/grouped_*/
+代码-initial/test_smoke_outputs/
+代码-initial/risk_phase3_outputs/
+
+# Keep only the latest runtime payloads needed by the current frontend
+代码-initial/risk_universe_v1_outputs/*
+!代码-initial/risk_universe_v1_outputs/latest_runtime/
+!代码-initial/risk_universe_v1_outputs/latest_runtime/**
+
+# Interactive outputs are runtime-generated and not needed in git
+代码-initial/risk_universe_v1_outputs/interactive_analysis/
+代码-initial/risk_universe_v1_outputs/checkpoints/
+代码-initial/risk_universe_v1_outputs/evaluation_results/
+代码-initial/risk_universe_v1_outputs/logs/
+代码-initial/risk_universe_v1_outputs/config.json
+代码-initial/risk_universe_v1_outputs/training_summary.json
+
+# Optional local raw-data copies not needed for the main deliverable
+raw_data/initial-5stocks/
+
+# Keep only the universe_v1 raw CSV set
+raw_data/*.csv
+!raw_data/universe_v1/
+!raw_data/universe_v1/**

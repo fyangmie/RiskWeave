@@ -1,0 +1,11 @@
+{
+  "symbols": [
+    "XOM"
+  ],
+  "weights": {
+    "XOM": 1
+  },
+  "analysis_date": "2025-12-30",
+  "mode": "single_asset",
+  "result_dir": "/server15/yxw/fyy/蓝桥杯/代码-initial/risk_universe_v1_outputs/evaluation_results"
+}

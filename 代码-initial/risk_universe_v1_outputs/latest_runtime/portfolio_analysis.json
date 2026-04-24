@@ -1,0 +1,140 @@
+{
+  "as_of_date": "2025-12-30",
+  "analysis": {
+    "analysis_date": "2025-12-30",
+    "portfolio_risk_score": 0.519426123858118,
+    "portfolio_risk_level": "Medium",
+    "weighted_average_risk_score": 0.4707669291666666,
+    "diversification_penalty": 0.2953186851784662,
+    "concentration_score": 0.08333333333333333,
+    "concentration_warning": false,
+    "asset_count": 12,
+    "risk_contribution_by_asset": [
+      {
+        "stock": "AAPL",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.4260135,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.25824387221883555,
+        "risk_contribution": 0.07337743507873119
+      },
+      {
+        "stock": "AMD",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.7829727,
+        "pred_label": 1,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.29553965150050304,
+        "risk_contribution": 0.13885824449900758
+      },
+      {
+        "stock": "AMZN",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.48327672,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.34406080962308677,
+        "risk_contribution": 0.08891788710456987
+      },
+      {
+        "stock": "COST",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.28166127,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.30054677544916547,
+        "risk_contribution": 0.0501449786690899
+      },
+      {
+        "stock": "GOOGL",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.38473287,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.30719402059964424,
+        "risk_contribution": 0.06884520317533108
+      },
+      {
+        "stock": "JPM",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.2960957,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.26961581738960705,
+        "risk_contribution": 0.05146106454415969
+      },
+      {
+        "stock": "META",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.54805,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.24203597226288986,
+        "risk_contribution": 0.09318128546535065
+      },
+      {
+        "stock": "MSFT",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.33101848,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.2541281822400502,
+        "risk_contribution": 0.056828802995303525
+      },
+      {
+        "stock": "NVDA",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.6809207,
+        "pred_label": 1,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.1983836924561581,
+        "risk_contribution": 0.11170349678845344
+      },
+      {
+        "stock": "TSLA",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.78539944,
+        "pred_label": 1,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.3557178561134473,
+        "risk_contribution": 0.14575861887917477
+      },
+      {
+        "stock": "UNH",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.3086943,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.322476972633068,
+        "risk_contribution": 0.055884461463707735
+      },
+      {
+        "stock": "XOM",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.34036747,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.39588059965513894,
+        "risk_contribution": 0.06503852133712049
+      }
+    ],
+    "suggested_actions": [
+      "Monitor high-risk names and tighten portfolio review frequency.",
+      "Consider trimming concentrated positions."
+    ],
+    "summary_text": "当前默认组合风险评分为 0.519，对应中风险。系统建议以高风险贡献资产为优先观察对象。"
+  }
+}

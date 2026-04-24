@@ -1,0 +1,28 @@
+{
+  "name": "us_largecap_risk_v1",
+  "start_date": "2016-01-01",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA",
+    "TSLA",
+    "AMD",
+    "JPM",
+    "XOM",
+    "UNH",
+    "COST"
+  ],
+  "default_demo_watchlist": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "TSLA",
+    "JPM"
+  ],
+  "min_selectable": 1,
+  "max_selectable": 5,
+  "data_frequency": "1d"
+}

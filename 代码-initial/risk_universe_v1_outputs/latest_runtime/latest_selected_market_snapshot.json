@@ -1,0 +1,28 @@
+{
+  "analysis_date": "2025-12-30",
+  "selected_symbols": [
+    "XOM"
+  ],
+  "asset_count": 1,
+  "rows": [
+    {
+      "Stock": "XOM",
+      "Prediction_Date": "2025-12-30",
+      "Start_Date": "2025-11-14",
+      "End_Date": "2025-12-29",
+      "Risk_Label": 0,
+      "Risk_Score": 0.34036747,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0038164833158687,
+      "label_col": "Risk_Label",
+      "Config": "Full Model",
+      "Risk_Logit": -0.66165715,
+      "Pred": 0,
+      "Risk_Group": "Medium"
+    }
+  ]
+}

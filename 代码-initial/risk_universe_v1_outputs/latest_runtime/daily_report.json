@@ -1,0 +1,303 @@
+{
+  "report_date": "2025-12-30",
+  "portfolio_summary": {
+    "analysis_date": "2025-12-30",
+    "portfolio_risk_score": 0.519426123858118,
+    "portfolio_risk_level": "Medium",
+    "weighted_average_risk_score": 0.4707669291666666,
+    "diversification_penalty": 0.2953186851784662,
+    "concentration_score": 0.08333333333333333,
+    "concentration_warning": false,
+    "asset_count": 12,
+    "risk_contribution_by_asset": [
+      {
+        "stock": "AAPL",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.4260135,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.25824387221883555,
+        "risk_contribution": 0.07337743507873119
+      },
+      {
+        "stock": "AMD",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.7829727,
+        "pred_label": 1,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.29553965150050304,
+        "risk_contribution": 0.13885824449900758
+      },
+      {
+        "stock": "AMZN",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.48327672,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.34406080962308677,
+        "risk_contribution": 0.08891788710456987
+      },
+      {
+        "stock": "COST",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.28166127,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.30054677544916547,
+        "risk_contribution": 0.0501449786690899
+      },
+      {
+        "stock": "GOOGL",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.38473287,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.30719402059964424,
+        "risk_contribution": 0.06884520317533108
+      },
+      {
+        "stock": "JPM",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.2960957,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.26961581738960705,
+        "risk_contribution": 0.05146106454415969
+      },
+      {
+        "stock": "META",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.54805,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.24203597226288986,
+        "risk_contribution": 0.09318128546535065
+      },
+      {
+        "stock": "MSFT",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.33101848,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.2541281822400502,
+        "risk_contribution": 0.056828802995303525
+      },
+      {
+        "stock": "NVDA",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.6809207,
+        "pred_label": 1,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.1983836924561581,
+        "risk_contribution": 0.11170349678845344
+      },
+      {
+        "stock": "TSLA",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.78539944,
+        "pred_label": 1,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.3557178561134473,
+        "risk_contribution": 0.14575861887917477
+      },
+      {
+        "stock": "UNH",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.3086943,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.322476972633068,
+        "risk_contribution": 0.055884461463707735
+      },
+      {
+        "stock": "XOM",
+        "weight": 0.08333333333333333,
+        "risk_score": 0.34036747,
+        "pred_label": 0,
+        "future_5d_volatility": null,
+        "future_5d_mdd": null,
+        "avg_abs_corr": 0.39588059965513894,
+        "risk_contribution": 0.06503852133712049
+      }
+    ],
+    "suggested_actions": [
+      "Monitor high-risk names and tighten portfolio review frequency.",
+      "Consider trimming concentrated positions."
+    ]
+  },
+  "market_snapshot": [
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "AAPL",
+      "Risk_Label": 0,
+      "Risk_Score": 0.4260135,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 0,
+      "Next_Return": -0.0024839932953827
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "AMD",
+      "Risk_Label": 0,
+      "Risk_Score": 0.7829727,
+      "Pred_Label": 1,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 0,
+      "Next_Return": -0.0012522808389991
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "AMZN",
+      "Risk_Label": 0,
+      "Risk_Score": 0.48327672,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0019821236719981
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "COST",
+      "Risk_Label": 0,
+      "Risk_Score": 0.28166127,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 0,
+      "Next_Return": -0.0025235059238513
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "GOOGL",
+      "Risk_Label": 0,
+      "Risk_Score": 0.38473287,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0009249568493068
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "JPM",
+      "Risk_Label": 0,
+      "Risk_Score": 0.2960957,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 0,
+      "Next_Return": -0.0010192214715991
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "META",
+      "Risk_Label": 0,
+      "Risk_Score": 0.54805,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0110218687356513
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "MSFT",
+      "Risk_Label": 0,
+      "Risk_Score": 0.33101848,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0007801596803003
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "NVDA",
+      "Risk_Label": 0,
+      "Risk_Score": 0.6809207,
+      "Pred_Label": 1,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 0,
+      "Next_Return": -0.0036127881121903
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "TSLA",
+      "Risk_Label": 0,
+      "Risk_Score": 0.78539944,
+      "Pred_Label": 1,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 0,
+      "Next_Return": -0.0113350052358717
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "UNH",
+      "Risk_Label": 0,
+      "Risk_Score": 0.3086943,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0097891133279197
+    },
+    {
+      "Prediction_Date": "2025-12-30",
+      "Stock": "XOM",
+      "Risk_Label": 0,
+      "Risk_Score": 0.34036747,
+      "Pred_Label": 0,
+      "Future_5D_Return": null,
+      "Future_5D_Volatility": null,
+      "Future_5D_MDD": null,
+      "Return_Label": 1,
+      "Next_Return": 0.0038164833158687
+    }
+  ],
+  "top_risk_assets": [
+    {
+      "Stock": "TSLA",
+      "Risk_Score": 0.78539944,
+      "Pred_Label": 1
+    },
+    {
+      "Stock": "AMD",
+      "Risk_Score": 0.7829727,
+      "Pred_Label": 1
+    },
+    {
+      "Stock": "NVDA",
+      "Risk_Score": 0.6809207,
+      "Pred_Label": 1
+    }
+  ],
+  "summary_text": "日报日期 2025-12-30。当前默认组合风险等级为 中风险，风险评分 0.519。若未来窗口尚未闭合，则页面会标记为“未来窗口未闭合”或“暂无可验证结果”。"
+}
